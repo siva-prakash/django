@@ -1,0 +1,15 @@
+{% extends "todo/layout.html" %}
+{% block body %}
+
+<title>Add Todo</title>
+
+<h1 style="color: aqua;">add Todo List</h1>
+<form action="{% url 'todo:add' %}" method="post">
+  {%csrf_token%}
+  {{form}}
+  <input type="submit">
+</form>
+<div style="padding-top: 20px;"><a href=" {% url 'todo:index' %}">back</a></div>
+
+
+{%endblock %}

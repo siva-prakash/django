@@ -1,0 +1,17 @@
+{% extends 'amvideo/layout.html' %}
+
+{% block body %}
+<ul>
+  <h1 style="font-weight: 500;">Welcome to the movie page</h1>
+  {% for item in movie %}
+
+
+  <li>{{item}}</li>
+
+  {% endfor %}
+
+</ul>
+<a href="{% url 'amvideo:index'  %}">back</a>
+<a href="{% url 'amvideo:add_movie' %}">Add Movie</a>
+
+{% endblock body %}

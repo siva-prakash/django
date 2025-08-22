@@ -1,0 +1,23 @@
+{% extends "todo/layout.html" %}
+
+
+
+{% block body%}
+
+<h1>Todo List</h1>
+<title>Todo List</title>
+
+<ul>
+  {% for listd in list %}
+
+  <li> {{listd}}</li>
+
+  {% endfor %}
+
+</ul>
+
+<a href="{% url 'todo:add'%}">Add Todo</a>
+
+
+
+{% endblock%}
